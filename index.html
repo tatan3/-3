@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Receta de Galletas con Listas Anidadas</title>
+  <style>
+    ul li ul {
+      margin-top: 5px;
+      margin-bottom: 5px;
+    }
+
+    /* Ingredientes secos con círculo */
+    ul li:first-child ul {
+      list-style-type: circle;
+    }
+
+    /* Ingredientes húmedos con cuadrado */
+    ul li:nth-child(2) ul {
+      list-style-type: square;
+    }
+
+    ol[type="I"] {
+      list-style-type: upper-roman;
+    }
+  </style>
+</head>
+<body>
+  <h1>Receta de Galletas de Avena</h1>
+
+  <h2>Ingredientes</h2>
+  <ul>
+    <li>Ingredientes secos
+      <ul>
+        <li>2 tazas de avena</li>
+        <li>1 taza de harina</li>
+        <li>1/2 taza de azúcar</li>
+        <li>1 pizca de sal</li>
+      </ul>
+    </li>
+    <li>Ingredientes húmedos
+      <ul>
+        <li>2 huevos</li>
+        <li>1/2 taza de mantequilla derretida</li>
+        <li>1 cucharadita de esencia de vainilla</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2>Preparación</h2>
+  <ol type="I">
+    <li>Mezclar los ingredientes secos en un bowl.</li>
+    <li>Batir los ingredientes húmedos en otro recipiente.</li>
+    <li>Unir las dos mezclas hasta obtener una masa homogénea.</li>
+    <li>Formar pequeñas bolitas y colocarlas en una bandeja para hornear.</li>
+    <li>Hornear a 180°C durante 15 minutos.</li>
+    <li>Dejar enfriar y servir.</li>
+  </ol>
+
+  <h2>Notas</h2>
+  <ul>
+    <li>No abrir el horno antes de tiempo.</li>
+    <li>Se pueden agregar pasas o chispas de chocolate.</li>
+    <li>Dejar espacio entre las galletas para que no se peguen.</li>
+  </ul>
+
+  <h2>Preparación detallada</h2>
+  <ol type="I">
+    <li>Preparar ingredientes secos:
+      <ul>
+        <li>Colocar la avena, harina, azúcar y sal en un bowl grande.</li>
+        <li>Mezclar bien hasta integrar todos los ingredientes.</li>
+      </ul>
+    </li>
+    <li>Preparar ingredientes húmedos:
+      <ul>
+        <li>Batir los huevos.</li>
+        <li>Agregar mantequilla derretida y esencia de vainilla.</li>
+        <li>Mezclar hasta obtener una mezcla líquida homogénea.</li>
+      </ul>
+    </li>
+    <li>Unir ambas mezclas y amasar.</li>
+    <li>Formar bolitas y colocar sobre bandeja engrasada.</li>
+    <li>Hornear durante 15 minutos a 180°C.</li>
+    <li>Enfriar y servir.</li>
+  </ol>
+</body>
+</html>
